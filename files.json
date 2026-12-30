@@ -44,6 +44,7 @@
   "page-19-perf.jpg",
   "page-20-howto.jpg",
   "page-21-monthly.jpg",
+  "photo.jpg",
   "sec-all.jpg",
   "sec-homeroom.jpg",
   "sec-lesson.jpg",
@@ -51,6 +52,9 @@
   "strip-all.jpg",
   "strip-homeroom.jpg",
   "strip-lesson.jpg",
+  "strip-photo.jpg",
+  "strip-timetable.jpg",
+  "strip-todo.jpg",
   "strip-work.jpg"
  ],
  "night": [
@@ -98,6 +102,7 @@
   "page-19-perf.jpg",
   "page-20-howto.jpg",
   "page-21-monthly.jpg",
+  "photo.jpg",
   "sec-all.jpg",
   "sec-homeroom.jpg",
   "sec-lesson.jpg",
@@ -105,6 +110,9 @@
   "strip-all.jpg",
   "strip-homeroom.jpg",
   "strip-lesson.jpg",
+  "strip-photo.jpg",
+  "strip-timetable.jpg",
+  "strip-todo.jpg",
   "strip-work.jpg"
  ],
  "marble": [
@@ -152,6 +160,7 @@
   "page-19-perf.jpg",
   "page-20-howto.jpg",
   "page-21-monthly.jpg",
+  "photo.jpg",
   "sec-all.jpg",
   "sec-homeroom.jpg",
   "sec-lesson.jpg",
@@ -159,6 +168,9 @@
   "strip-all.jpg",
   "strip-homeroom.jpg",
   "strip-lesson.jpg",
+  "strip-photo.jpg",
+  "strip-timetable.jpg",
+  "strip-todo.jpg",
   "strip-work.jpg"
  ],
  "sunset": [
@@ -206,6 +218,7 @@
   "page-19-perf.jpg",
   "page-20-howto.jpg",
   "page-21-monthly.jpg",
+  "photo.jpg",
   "sec-all.jpg",
   "sec-homeroom.jpg",
   "sec-lesson.jpg",
@@ -213,6 +226,9 @@
   "strip-all.jpg",
   "strip-homeroom.jpg",
   "strip-lesson.jpg",
+  "strip-photo.jpg",
+  "strip-timetable.jpg",
+  "strip-todo.jpg",
   "strip-work.jpg"
  ],
  "pencil": [
@@ -260,6 +276,7 @@
   "page-19-perf.jpg",
   "page-20-howto.jpg",
   "page-21-monthly.jpg",
+  "photo.jpg",
   "sec-all.jpg",
   "sec-homeroom.jpg",
   "sec-lesson.jpg",
@@ -267,6 +284,9 @@
   "strip-all.jpg",
   "strip-homeroom.jpg",
   "strip-lesson.jpg",
+  "strip-photo.jpg",
+  "strip-timetable.jpg",
+  "strip-todo.jpg",
   "strip-work.jpg"
  ],
  "crayon": [
@@ -314,6 +334,7 @@
   "page-19-perf.jpg",
   "page-20-howto.jpg",
   "page-21-monthly.jpg",
+  "photo.jpg",
   "sec-all.jpg",
   "sec-homeroom.jpg",
   "sec-lesson.jpg",
@@ -321,6 +342,9 @@
   "strip-all.jpg",
   "strip-homeroom.jpg",
   "strip-lesson.jpg",
+  "strip-photo.jpg",
+  "strip-timetable.jpg",
+  "strip-todo.jpg",
   "strip-work.jpg"
  ],
  "school": [
@@ -368,6 +392,7 @@
   "page-19-perf.jpg",
   "page-20-howto.jpg",
   "page-21-monthly.jpg",
+  "photo.jpg",
   "sec-all.jpg",
   "sec-homeroom.jpg",
   "sec-lesson.jpg",
@@ -375,6 +400,9 @@
   "strip-all.jpg",
   "strip-homeroom.jpg",
   "strip-lesson.jpg",
+  "strip-photo.jpg",
+  "strip-timetable.jpg",
+  "strip-todo.jpg",
   "strip-work.jpg"
  ]
 }
